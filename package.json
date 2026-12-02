@@ -63,7 +63,7 @@
     "@typescript-eslint/parser": "^8",
     "adm-zip": "^0.6.1",
     "aws-cdk": "^2",
-    "aws-cdk-lib": "2.239.0",
+    "aws-cdk-lib": "2.260.0",
     "commit-and-tag-version": "^13",
     "constructs": "10.5.1",
     "esbuild": "^0.28.2",
