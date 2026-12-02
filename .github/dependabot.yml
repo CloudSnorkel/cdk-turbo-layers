@@ -1,0 +1,59 @@
+# Only test assets used by the integration snapshot. The root package.json and
+# pnpm-lock.yaml are handled by projen's upgrade-main workflow.
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directories:
+      - /test/assets/npm
+      - /test/assets/yarn
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 5
+    groups:
+      test-assets-npm:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directories:
+      - /test/assets/pipenv
+      - /test/assets/poetry
+      - /test/assets/requirements
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 5
+    groups:
+      test-assets-pip:
+        patterns: ["*"]
+
+  - package-ecosystem: bundler
+    directory: /test/assets/bundler
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 5
+    groups:
+      test-assets-bundler:
+        patterns: ["*"]
+    # integ test still runs on Ruby 2.7
+    ignore:
+      - dependency-name: faker
+        versions: [">= 3.5"]
+      - dependency-name: i18n
+        versions: [">= 1.15"]
+
+  - package-ecosystem: maven
+    directory: /test/assets/maven
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 5
+    groups:
+      test-assets-maven:
+        patterns: ["*"]
+    # FunctionOne.jar is prebuilt against these versions, so avoid breaking changes
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]

@@ -176,10 +176,10 @@ class JavaTest extends Construct {
   }
 }
 
-new PythonTest(layerStack, 'Python 3.9 CodeBuild x64', lambda.Runtime.PYTHON_3_9, DependencyPackagerType.CODEBUILD, lambda.Architecture.X86_64);
-new PythonTest(layerStack, 'Python 3.9 Lambda x64', lambda.Runtime.PYTHON_3_9, DependencyPackagerType.LAMBDA, lambda.Architecture.X86_64);
-new PythonTest(layerStack, 'Python 3.9 CodeBuild arm64', lambda.Runtime.PYTHON_3_9, DependencyPackagerType.CODEBUILD, lambda.Architecture.ARM_64);
-new PythonTest(layerStack, 'Python 3.9 Lambda arm64', lambda.Runtime.PYTHON_3_9, DependencyPackagerType.LAMBDA, lambda.Architecture.ARM_64);
+new PythonTest(layerStack, 'Python 3.13 CodeBuild x64', lambda.Runtime.PYTHON_3_13, DependencyPackagerType.CODEBUILD, lambda.Architecture.X86_64);
+new PythonTest(layerStack, 'Python 3.13 Lambda x64', lambda.Runtime.PYTHON_3_13, DependencyPackagerType.LAMBDA, lambda.Architecture.X86_64);
+new PythonTest(layerStack, 'Python 3.13 CodeBuild arm64', lambda.Runtime.PYTHON_3_13, DependencyPackagerType.CODEBUILD, lambda.Architecture.ARM_64);
+new PythonTest(layerStack, 'Python 3.13 Lambda arm64', lambda.Runtime.PYTHON_3_13, DependencyPackagerType.LAMBDA, lambda.Architecture.ARM_64);
 new NodejsTest(layerStack, 'Node.js 16 CodeBuild x64', lambda.Runtime.NODEJS_16_X, DependencyPackagerType.CODEBUILD, lambda.Architecture.X86_64);
 new NodejsTest(layerStack, 'Node.js 16 Lambda x64', lambda.Runtime.NODEJS_16_X, DependencyPackagerType.LAMBDA, lambda.Architecture.X86_64);
 new NodejsTest(layerStack, 'Node.js 18 CodeBuild x64', lambda.Runtime.NODEJS_18_X, DependencyPackagerType.CODEBUILD, lambda.Architecture.X86_64);
