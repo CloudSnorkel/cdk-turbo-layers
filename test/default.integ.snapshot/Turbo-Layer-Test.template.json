@@ -535,7 +535,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Python313CodeBuildx64PackagerBucketAutoDeleteObjectsCustomResourceC70F87CE",
@@ -1223,7 +1223,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Description": {
      "Fn::Join": [
       "",
@@ -2292,7 +2292,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "b585179dc46d9100f31367c1eb03e063c4e1a396f99a6a188ac4a05a16ae4fa5.zip"
+     "S3Key": "fae8b01d672b4358f1599a33d169a0c6f86e8d50677c9f50779567c206dcd285.zip"
     },
     "Timeout": 900,
     "MemorySize": 128,
@@ -2303,7 +2303,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "AWSCDKTriggerCustomResourceProviderCustomResourceProviderRoleE18FAF0A"
@@ -3765,7 +3765,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Python313CodeBuildarm64PackagerBucketAutoDeleteObjectsCustomResource1F3BEB03",
@@ -5869,7 +5869,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Nodejs16CodeBuildx64PackagerBucketAutoDeleteObjectsCustomResourceECDBB686",
@@ -7682,7 +7682,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Nodejs18CodeBuildx64PackagerBucketAutoDeleteObjectsCustomResourceB9FA1B1F",
@@ -9495,7 +9495,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Nodejs16CodeBuildarm64PackagerBucketAutoDeleteObjectsCustomResource3FB13188",
@@ -11308,7 +11308,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Nodejs18CodeBuildarm64PackagerBucketAutoDeleteObjectsCustomResourceD3FB8A54",
@@ -13121,7 +13121,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Ruby27CodeBuildx64PackagerBucketAutoDeleteObjectsCustomResourceC3F6F6E8",
@@ -14313,7 +14313,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Ruby27CodeBuildarm64PackagerBucketAutoDeleteObjectsCustomResource63E0C116",
@@ -15505,7 +15505,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Java11CodeBuildx64PackagerBucketAutoDeleteObjectsCustomResource75E0411C",
@@ -16214,7 +16214,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "Java11CodeBuildarm64PackagerBucketAutoDeleteObjectsCustomResourceEC00A360",
