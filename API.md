@@ -4,7 +4,7 @@
 
 ### JavaDependencyPackager <a name="JavaDependencyPackager" id="@cloudsnorkel/cdk-turbo-layers.JavaDependencyPackager"></a>
 
-- *Implements:* aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
 
 Packager for creating Lambda layers for Java dependencies in AWS.
 
@@ -198,7 +198,7 @@ The principal to grant permissions to.
 
 ### NodejsDependencyPackager <a name="NodejsDependencyPackager" id="@cloudsnorkel/cdk-turbo-layers.NodejsDependencyPackager"></a>
 
-- *Implements:* aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
 
 Packager for creating Lambda layers for Node.js dependencies in AWS. Nothing is done locally so this doesn't require Docker, doesn't download any packages and doesn't upload huge files to S3.
 
@@ -444,7 +444,7 @@ The principal to grant permissions to.
 
 ### PythonDependencyPackager <a name="PythonDependencyPackager" id="@cloudsnorkel/cdk-turbo-layers.PythonDependencyPackager"></a>
 
-- *Implements:* aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
 
 Packager for creating Lambda layers for Python dependencies in AWS.
 
@@ -719,7 +719,7 @@ The principal to grant permissions to.
 
 ### RubyDependencyPackager <a name="RubyDependencyPackager" id="@cloudsnorkel/cdk-turbo-layers.RubyDependencyPackager"></a>
 
-- *Implements:* aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.aws_iam.IGrantable, aws-cdk-lib.aws_ec2.IConnectable
 
 Packager for creating Lambda layers for Ruby dependencies in AWS.
 

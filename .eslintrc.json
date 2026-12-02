@@ -47,6 +47,8 @@
     "node_modules/",
     "*.generated.ts",
     "coverage",
+    "src/package-codebuild-function.ts",
+    "src/package-nodejs-function.ts",
     "!.projenrc.js"
   ],
   "rules": {
@@ -160,7 +162,8 @@
           "**/test/**",
           "**/build-tools/**",
           "src/package-codebuild.lambda.ts",
-          "src/package-nodejs.lambda.ts"
+          "src/package-nodejs.lambda.ts",
+          ".projenrc.js"
         ],
         "optionalDependencies": false,
         "peerDependencies": true
