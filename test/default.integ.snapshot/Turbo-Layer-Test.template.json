@@ -15547,7 +15547,7 @@
     "AssetBucket": {
      "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
     },
-    "AssetKey": "b48112b8d8d6205d35abe602baf6fd4a22bd95822534c285187d26c0ed3c7c81.zip"
+    "AssetKey": "c77dd24458a23116adf754237c47955d5ee1e774de9dbd39c19af5c8195d41c6.zip"
    },
    "DependsOn": [
     "Java11CodeBuildx64PackagerPackageHandler0258546C",
@@ -16256,7 +16256,7 @@
     "AssetBucket": {
      "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
     },
-    "AssetKey": "b48112b8d8d6205d35abe602baf6fd4a22bd95822534c285187d26c0ed3c7c81.zip"
+    "AssetKey": "c77dd24458a23116adf754237c47955d5ee1e774de9dbd39c19af5c8195d41c6.zip"
    },
    "DependsOn": [
     "Java11CodeBuildarm64PackagerPackageHandlerC76B3EAB",
