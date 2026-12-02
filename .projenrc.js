@@ -125,7 +125,11 @@ project.gitattributes.addAttributes('Dockerfile', 'eol=lf');
 
 // we can't count on @aws-sdk to be there because the user might use nodejs 16 or 18
 const bundleNodejsStep = project.tasks.tryFind('bundle:package-nodejs.lambda').steps[0];
-bundleNodejsStep.exec = bundleNodejsStep.exec.replace('--external:@aws-sdk/*', '');
+if (bundleNodejsStep.execArgs) {
+  bundleNodejsStep.execArgs = bundleNodejsStep.execArgs.filter(arg => arg !== '--external:@aws-sdk/*');
+} else {
+  bundleNodejsStep.exec = bundleNodejsStep.exec.replace('--external:@aws-sdk/*', '');
+}
 
 // extra lambdas
 project.bundler.bundleTask.exec('rm -rf assets/package-ruby.lambda');
