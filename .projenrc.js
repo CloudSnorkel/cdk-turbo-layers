@@ -12,6 +12,11 @@ const project = new awscdk.AwsCdkConstructLibrary({
   license: 'Apache-2.0',
   description: 'Speed-up Lambda function deployment with dependency layers built in AWS',
   packageManager: 'pnpm', // for cooldown support
+  pnpmOptions: {
+    workspaceYamlOptions: {
+      minimumReleaseAge: 7200, // same five days as depsUpgradeOptions.cooldown, but for transitive deps too
+    },
+  },
   devDeps: [
     'esbuild', // for faster NodejsFunction bundling
     '@aws-sdk/client-codebuild',
